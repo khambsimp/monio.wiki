@@ -61,4 +61,46 @@ computational models are at scale or competition models are in development. You
        right as variables friendly once you do that represent them as variables
        you do have something pretty similar right you have something pretty
        similar something pretty similar to you know algebra two algorithms
-       right as they’re currently right Similar structures to deficient algorithms often you have to define efficient ways or methods or algorithms to actually actually access and organize data right or synthetic data that would the computer would reason about right so if you make the reason about the actually becomes simpler, so those are two tools for computer Now here’s another one. Another one is frankly cryptography right so photography is important because this talk about information preservation right whenever we pass information around we always have to ensure that the correct information going to the right place and that’s quality has been preserved frankly, you know, as it past the network, it can be that the information can be altered to preserve the quality in the information we need a concept of cryptography a concept of photography and it’s really really important and crucial in them real world discrete systems, right especially discrete systems with many users or users that might have different perspectives on the data or utilization of data frankly many times we don’t know we don’t know how our own information systems are going to be utilized and what they’re gonna process so in that case It’s really a design decision that we cannot anticipate so we must anticipate that at some point will need to be cryptograph secure right next we have you know concept of this programming language theory and programming. Language theory is also discrete. Mathematics programming language theory it involves two different concepts. One concept is that of the machine of the times this machine is usable to machine Concept is that of the instruction and frankly we found that instructions for computers are actually as valuable as touring machine the other way to interact with the computer or pass commands to discrete system again or actually discrete mathematics in themselves however right too many times reuse these discrete mathematical systems we will define them either programming languages or to limit their use in comparison to a natural language or make them even more logical. We might use a formal language or we can go into logic and mathematics and type theories which inherently right involved categorization and contextualization of discrete systems, so it’s not that theory and form languages are different than programming language theory it is a different means to next. We talk about some some theories again. These are from really mathematics but they’re they’re found all over right I want them is graph theory right is that this idea that Structure could be representing of graphs with different method so it’s in a similar waiver if you’re if you have a number of discreet systems that you intend to utilize repeatedly right also organize how you call those instructions and likely will be the results if you want to do it efficiently and reuse components to their mostsimilar way theory is also the concept of a machine itself or discrete system itself that is designed to manage data that’s designed to process discreet systems are instructions. They tend to have reusable forms themselves because these automata and I’ve been studied extensively and still have more studies done. 
+
+
+       right as they’re currently right Similar structures to deficient algorithms
+        often you have
+       to define efficient ways or methods or algorithms to actually actually
+ access and organize
+data right or synthetic data that would the computer would reason about right so if you make
+ the
+ reason about the actually becomes simpler, so those are two tools for computer Now here’s
+ another one. Another one is frankly cryptography right so photography is important because 
+       this talk about information preservation right whenever we pass information around we always
+       have to ensure that the correct information going to the right place and that’s quality has
+       been preserved frankly, you know, as it past the network, it can be that the information can
+       be altered to preserve the quality in the information we need a concept of cryptography a
+       concept of photography and it’s really really important and crucial in them real world
+       discrete systems, right especially discrete systems with many users or users that might have
+       different perspectives on the data or utilization of data frankly many times we don’t know we
+       don’t know how our own information systems are going to be utilized and what they’re gonna
+       process so in that case It’s really a design decision that we cannot anticipate so we must
+       anticipate that at some point will need to be cryptograph secure right next we have you know
+       concept of this programming language theory and programming. Language theory is also
+       discrete. Mathematics programming language theory it involves two different concepts. One
+       concept is that of the machine of the times this machine is usable to machine Concept is that
+       of the instruction and frankly we found that instructions for computers are actually as
+       valuable as touring machine the other way to interact with the computer or pass commands to
+       discrete system again or actually discrete mathematics in themselves however right too many
+       times reuse these discrete mathematical systems we will define them either programming
+       languages or to limit their use in comparison to a natural language or make them even more
+       logical. We might use a formal language or we can go into logic and mathematics and type
+       theories which inherently right involved categorization and contextualization of discrete
+       systems, so it’s not that theory and form languages are different than programming language
+       theory it is a different means to next. We talk about some some theories again. These are
+
+
+       from really mathematics but they’re they’re found all over right I want them is graph theory
+       right is that this idea that Structure could be representing of graphs with different method
+       so it’s in a similar waiver if you’re if you have a number of discreet systems that you
+       intend to utilize repeatedly right also organize how you call those instructions and likely
+       will be the results if you want to do it efficiently and reuse components to their
+       mostsimilar way theory is also the concept of a machine itself or discrete system itself that
+       is designed to manage data that’s designed to process discreet systems are instructions. They
+       tend to have reusable forms themselves because these automata and I’ve been studied
+       extensively and still have more studies done.
