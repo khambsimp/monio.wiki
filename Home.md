@@ -78,3 +78,8 @@ mostsimilar way theory is also the concept of a machine itself or discrete syste
 is designed to manage data that’s designed to process discreet systems are instructions. They
 tend to have reusable forms themselves because these automata and I’ve been studied
 extensively and still have more studies done.
+# Discrete Mathematics
+# Information Science
+# Data Science
+# Network Science
+# Computer Science
