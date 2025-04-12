@@ -80,6 +80,19 @@ tend to have reusable forms themselves because these automata and I’ve been st
 extensively and still have more studies done.
 # Discrete Mathematics
 # Information Science
+## Information Theory
 # Data Science
 # Network Science
 # Computer Science
+# References
+[1] 
+```bibtex
+@article{shannon1948,
+  title={A Mathematical Theory of Communication},
+  author={Shannon, C. E.},
+  journal={Bell System Technical Journal},
+  volume={27},
+  pages={379--423},
+  year={1948},
+}
+```
