@@ -85,7 +85,7 @@ extensively and still have more studies done.
 # Network Science
 # Computer Science
 # References
-[1] 
+[1] Claude Shannon a Mathematical Theory of Communication
 ```bibtex
 @article{shannon1948,
   title={A Mathematical Theory of Communication},
