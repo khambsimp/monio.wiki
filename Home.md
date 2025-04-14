@@ -1,10 +1,30 @@
 # Welcome to the monio wiki!
 # Game Design
-Sometimes Programming presents itself to you, as a Video Game. Wouldn't things be funnier if in principles more like Game Design, instead of the Discrete Mathematics which underlies how we reason about Computers. Monoid internet is really a play on terms to suggest we may have overlooked something. Our assumptions in terms of Computing are that people cannot reason a Computer in its entirety. Therefore, there is no real gain from trying to abstract out computing at many different scales.
-One of the first misconceptions which monio disproves is this one. Now, how does that translate in terms of how monio is structured. Well, monio was the first Computer to be developed on an explicit quantitative basis that is with real estimations dependent on theoretical computer science calculated for its performance before design. This perspective is not entirely new. the  lines of how Alana Turing and Johann vonNeumann started developing assumptions about how our current computing landscape should look like.These were large changes in terms of what Computers could be developed for and what kinds of problems they could possible love for people in the future. However, that analysis has to start somewhere.
-ll right, so is this thing on OK so it looks like the text speech works right
-now so I’ll try to essentially develop you know some technological ideas about
-you know computer science and our approach to it that I think is more sound than what we have right now or is gonna explain even within the computer science curriculum as it currently stands right so You start here right so first things created basically a list really not numbered list of the different. You don’t really components of computer. Science should really be information science but computer science as it stands today right and I think we we we as a community, we’re really trying to, really just amount amount of that computer that you approached however I think that in computer science I’m gonna oppose this with physics differential equations you know you know really is like the dominant you know factor and I’m and I’m going to focus on you. I’m gonna focus on. I’m gonna focus on, what what what you know we computer science the fact is you actually have multiple approaches that look very different
+Sometimes Programming presents itself to you, as a Video Game. Wouldn't things
+be more fun if principles from Game Design, instead of Discrete Mathematics
+influenced how people reason about Computers? Monoid Internet is really a play
+on words to suggest we may have overlooked something.
+
+One common assumption we have about Computing, is that we need help when
+reasoning about them. Therefore, there is no real gain from trying to develop
+abstract ideas about computing, because at the end of the day we are limited by
+our imagination. monio is a play on this concept. Now, how does that translate
+to how monio is structured? Well, monio is all about quantification, in a fun
+way. monio is designed around what we can understand. It leaves complexity to
+remain something that Scientists study. In other words is monio is an example of
+design influencing of performance.
+
+Alan Turing and Johann von Neumann are Scientists cited as instrumental in
+describing the relationship between the Computers we create, and how we
+conceptualize Computing as a society. In the context they were writing in, it is
+apparent that their papers served as an outline, a bucket list for Scientists of
+the future. These were challenging ideas because they conflicted with ideas
+people held in terms of what Computers could be developed for, and the role they
+suggested Computers would have in the lives of people in the future. However,
+if there is any role which Scientists continue to play in our lives, it is that
+they challenge notions which we in Society take for granted.
+
+ You don’t really components of computer. Science should really be information science but computer science as it stands today right and I think we we we as a community, we’re really trying to, really just amount amount of that computer that you approached however I think that in computer science I’m gonna oppose this with physics differential equations you know you know really is like the dominant you know factor and I’m and I’m going to focus on you. I’m gonna focus on. I’m gonna focus on, what what what you know we computer science the fact is you actually have multiple approaches that look very different
 but are fundamentally touring machines or fundamentally fundamentally
 discrete mathematics categories that a model fall however when
 computational models are at scale or competition models are in development. You
