@@ -24,7 +24,16 @@ suggested Computers would have in the lives of people in the future. However,
 if there is any role which Scientists continue to play in our lives, it is that
 they challenge notions which we in Society take for granted.
 
- You don’t really components of computer. Science should really be information science but computer science as it stands today right and I think we we we as a community, we’re really trying to, really just amount amount of that computer that you approached however I think that in computer science I’m gonna oppose this with physics differential equations you know you know really is like the dominant you know factor and I’m and I’m going to focus on you. I’m gonna focus on. I’m gonna focus on, what what what you know we computer science the fact is you actually have multiple approaches that look very different
+Computers tend to come distributed as a lego set. First, there are the legos
+themselves: the bits and pieces which we use to describe the information we are
+interested in. Then there is the network, the way the bits are systematically
+written to enable them to transmit their source information efficiently. Then
+there is the reconstructed aspect of Data. Bits become, and are interpreted as
+crucial numbers, or elements within natural language. Finally, as person or
+automata computes this data converting it to another form.
+
+Information, as opposed to physics resembles a list of techniques, instead of a
+collection of models. Computer science, I’m going to oppose this with physics, differential equations you know you know really is like the dominant you know factor and I’m and I’m going to focus on you. I’m gonna focus on. I’m gonna focus on, what what what you know we computer science the fact is you actually have multiple approaches that look very different
 but are fundamentally touring machines or fundamentally fundamentally
 discrete mathematics categories that a model fall however when
 computational models are at scale or competition models are in development. You
