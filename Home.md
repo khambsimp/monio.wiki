@@ -39,10 +39,13 @@ Information, as opposed to physics resembles a list of techniques, rather than a
 collection of models each of increasing refinement. differential equations.
 
 Within computer science the fact is you actually have multiple approaches that look
-very different but are fundamentally touring machines or fundamentally fundamentally
-discrete mathematics categories that a model fall however when
-computational models are at scale or competition models are in development. You
-know they tend to look different right they tend to look different right so our
+very different but are fundamentally turing machines or
+discrete mathematics. Models within information science are harder to discern,
+because the utility of a computational model becomes apparent once a discrete system
+becomes of scale, while the student of Computation learns these models before even
+developing a working system.
+
+You know they tend to look different right they tend to look different right so our
 goal here is to really talk about you know what are the different ways that
 competition models can be developed and you know giving these different models
 of competition development you know what is best, right For you know really
