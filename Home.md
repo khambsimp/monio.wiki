@@ -1,37 +1,41 @@
 # Welcome to the monio wiki!
+# Computing
+This wiki is not about Computing, it is about how to orient your mind in such a way
+that Computation is possible.
 # Game Design
-Sometimes Programming presents itself to you, as a Video Game. Wouldn't things
-be more fun if principles from Game Design, instead of Discrete Mathematics
-influenced how people reason about Computers? Monoid Internet is really a play
+Sometimes programming presents itself to you, as a video game. Wouldn't things
+be more fun if principles from game design, instead of discrete mathematics
+influenced how people reason about computers? Monoid Internet is really a play
 on words to suggest we may have overlooked something.
 
-One common assumption we have about Computing, is that we need help when
+One common assumption we have about computing, is that we need help when
 reasoning about them. Therefore, there is no real gain from trying to develop
 abstract ideas about computing, because at the end of the day we are limited by
-our imagination. monio is a play on this concept. Now, how does that translate
-to how monio is structured? Well, monio is all about quantification, in a fun
-way. monio is designed around what we can understand. It leaves complexity to
-remain something that Scientists study. In other words is monio is an example of
-design influencing of performance.
+our imagination. Monio is a play on this concept. Now, how does that translate
+to how monio is structured? Well, monio is all about quantification. In a fun
+way. Monio is designed around a Computer architecture anyone can understand. 
+It leaves complexity to remain something that Scientists study. In other 
+words: monio is an example of design influencing performance.
 
 Alan Turing and Johann von Neumann are Scientists cited as instrumental in
-describing the relationship between the Computers we create, and how we
-conceptualize Computing as a society. In the context they were writing in, it is
-apparent that their papers served as an outline, a bucket list for Scientists of
+describing the relationship between the computers we create, and how we
+conceptualize computing as a society. In the context they were writing in, it is
+apparent that their papers served as an outline, a bucket list for scientists of
 the future. These were challenging ideas because they conflicted with ideas
-people held in terms of what Computers could be developed for, and the role they
-suggested Computers would have in the lives of people in the future. However,
-if there is any role which Scientists continue to play in our lives, it is that
-they challenge notions which we in Society take for granted.
+people held in terms of what computers could be developed for, and the role they
+suggested computers would have in the lives of people in the future. However,
+if there is any role which scientists continue to play in our lives, it is that
+they challenge notions which we in society take for granted.
 
-Computers tend to come distributed as a lego set. First, there are the legos
-themselves: the bits and pieces which we use to describe the information we are
-interested in. Then there is the network, the way the bits are systematically
-written to enable them to transmit their source information efficiently. Then
-there is the reconstructed aspect of Data. Bits become, and are interpreted as
-crucial numbers, or elements within natural language. Finally, as person or
-automata computes this data converting it to another form.
+Computers tend to come assembled as a lego set. First, there are the legos
+themselves. The bits and pieces we use to describe information we are
+interested in. Networks are created to stick the bits together, and
+enable Computers to transmit their source information efficiently. Then
+there is the ability of data to be reconstructed. Bits become, and are interpreted as
+crucial elements within natural language. Finally, a person or
+automaton computes this data converting it to another form.
 
+<<<<<<< HEAD
 Information, as opposed to physics resembles a list of techniques, instead of a
 collection of models. Computer science, I’m going to oppose this with physics,
 and in particular differential equations. On the contrary within computer
@@ -42,6 +46,23 @@ falls in when the computational model has not been developed at scale or
 competing models are in development. Our goal here, is to discuss the different
 ways that computer models can be developed, and by understanding these different
 models of computing determining an appropriate apporoach. different project we can use and how do these are
+=======
+Information, as opposed to physics resembles a list of techniques, rather than a
+collection of models each of increasing refinement. differential equations.
+
+Within computer science the fact is you actually have multiple approaches that look
+very different but are fundamentally turing machines or
+discrete mathematics. Models within information science are harder to discern,
+because the utility of a computational model becomes apparent once a discrete system
+becomes of scale, while the student of Computation learns these models before even
+developing a working system.
+
+You know they tend to look different right they tend to look different right so our
+goal here is to really talk about you know what are the different ways that
+competition models can be developed and you know giving these different models
+of competition development you know what is best, right For you know really
+not really best but what a different project we can use and how do these are
+>>>>>>> 2ddbc20ae0fbb44018668325f8f0c824ec0c23fb
 form computer science as a whole right so I think that the computer science
 done is really discreet math right so it starts with the screen most of the
 concepts in computer could be reduced to discrete mathematics one way or
