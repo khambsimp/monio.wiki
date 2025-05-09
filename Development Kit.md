@@ -1,8 +1,3 @@
-GUI
-CLI
-API
-ABI
-
 # Framework
 # Game Development Kit
 ## Game Engine
@@ -24,3 +19,4 @@ UIKit
 ## systemverilog
 ## GDS IV
 Text Editor
+## Hackable Text Editor
