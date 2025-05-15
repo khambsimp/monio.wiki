@@ -1,4 +1,4 @@
-# Welcome to the monio wiki!
+# Welcome to the Monio Wiki!
 # Computing
 This wiki is not about Computing, it is about how to orient your mind in such a way
 that Computation is possible.
@@ -70,15 +70,13 @@ lot similar to algebra and similar with the algebra simplifies you
 triggered trigonometry geometry algebra right is a similar way or
 method that in a similar way or method that that basically structures
 computers, but even discreet systems can be represented algebraically
-right as variables friendly once you do that represent them as variables     you do have something pretty similar right you have something pretty
- similar something pretty similar to you know algebra two algorithms
+right as variables friendly once you do that represent them as variables
+you do have something pretty similar right you have something pretty
+similar something pretty similar to you know algebra two algorithms
 right as they’re currently right Similar structures to deficient algorithms
-often you have
-to define efficient ways or methods or algorithms to actually actually
- access and organize
-data right or synthetic data that would the computer would reason about right so if you make
-the
-reason about the actually becomes simpler, so those are two tools for computer Now here’s
+often you have to define efficient ways or methods or algorithms to actually actually
+access and organize data right or synthetic data that would the computer would reason about right so if you make
+the reason about the actually becomes simpler, so those are two tools for computer Now here’s
 another one. Another one is frankly cryptography right so photography is important because
 this talk about information preservation right whenever we pass information around we always
 have to ensure that the correct information going to the right place and that’s quality has
@@ -135,6 +133,8 @@ A relevant question today is whether a natural language interface, falls under
 the realm of a mathematically describable or non describable system.
 one of those right that we do not know right, but we’re going to instead back We’re going to instead backtrack out what large tank winter models and artificial intelligence are to show that we for a large portion of their behavior. We actually do have set theoretical or proof statements about them, and therefore a large portion of this behavior or of them as a discreet description, as a system should actually fall on your mathematics which already exist right and then we can locate a Delta as for the extent to which they do not exist Right now now no what are the major mathematical descriptors of a large language model? What do we know about large language from a mathematical perspective? What we know about large language models is that a they definitely have discrete systems that encode aspects of generative language and computability are we trying to limit them into computability theory not at first right at first what we want to do is show that mathematically they have underpinnings right and then later on we can start to show or argue that these mathematical underpinnings can be existing described in a discreet universe so the next important argument is the fact that our is determining whether the discrete representation of an L system right and it’s probably its properties right occur within the system or outside of it meaning that if the data were changed or corrupted pro realistically would that change the outcome of the actual model itself and real data just to us that it would not right in fact, we know that accuracy for large language models is not paramount rather than accuracy. Frankly, if you derive it with basically a lower bit representation, you still get more or less the same size and fidelity model right now this would suggest that that this would not change the internal representation of data within the large language model or of its final state no bringing in again for volunteering similar , but in a discreet sense is the system computer right so does this system actually lead to a finite representation in a reasonable number of time now to answer this question or focus on systems basically already exist. These have been built right and what we know is that yes there are is a capability for large language models to be represented on computers that are 64 bit likely multi cord, but 64 bit at a lower lower bit representation and with the memory, the dynamic memory that we have available available today, and these systems would be once which could represent be represented and lead to a finite solution in a reasonable amount of time for all persons they are computable functions using general purpose processor, general purpose, computers, and journal, purpose programming, languages, meaning that this experiment is accessible right now if you ask what section of the study should this be placed? It’s clear that a lot of this argument actually come from just the essential information theory argument why because it involves discrete systems which are discernible down to bits or the binary set and it also involves the probability of comprehensible language therefore, this is an experiment that can be done with the Jupiter notebook.
 
+The Art of Programming, first start with a very simple use case and get the software to work once.
+
 Continued:
 
 
@@ -164,6 +164,7 @@ Continued:
 # Data Science
 # Network Science
 # Computer Science
+At this point you are studying algorithms Khambrel. You could have just used string slicing.
 # References
 [1] Claude Shannon a Mathematical Theory of Communication
 ```bibtex
