@@ -111,6 +111,7 @@ tend to have reusable forms themselves because these automata and I’ve been st
 extensively and still have more studies done.
 # Discrete Mathematics
 # Information Science
+Dependency management is one of the biggest problems facing Information Science today. Many solutions exist to ensure that programmers are developing software in a Binary identitcal environment, which actually can be well defined, however, is done thorugh compilation and version control right now.
 ## Information Theory
 ** Natural Language Interface **
 The foundational development of mathematics as it pertains to mathematics,
