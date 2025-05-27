@@ -17,9 +17,9 @@ way. Monio is designed around a Computer architecture anyone can understand.
 It leaves complexity to remain something that Scientists study. In other
 words: monio is an example of design influencing performance.
 
-Alan Turing and Johann von Neumann are Scientists cited as instrumental in
-describing the relationship between the computers we create, and how we
-conceptualize computing as a society. In the context they were writing in, it is
+What is the relationship between the computers we create, and how we
+conceptualize computing as a society? In the context which scientists like
+John von Neumanna and Alan Turing were writing in, it is
 apparent that their papers served as an outline, a bucket list for scientists of
 the future. These were challenging ideas because they conflicted with ideas
 people held in terms of what computers could be developed for, and the role they
@@ -31,15 +31,14 @@ Computers tend to come assembled as a lego set. First, there are the legos
 themselves. The bits and pieces we use to describe information we are
 interested in. Networks are created to stick the bits together, and
 enable Computers to transmit their source information efficiently. Then
-there is the ability of data to be reconstructed. Bits become, and are interpreted as
+there is the ability of data to be reconstructed within another Computer
+or on another Computer Screen. Bits become, and are interpreted as
 crucial elements within natural language. Finally, a person or
 automaton computes this data converting it to another form.
 
-Information, as opposed to physics resembles a list of techniques, instead of a
-collection of models. Computer science, I’m going to oppose this with physics,
-and in particular differential equations. On the contrary within computer
-science we have multiple approaches that look very different but are
-fundamentally turing machines, or fundamentally
+Information resembles a list of techniques. Computer science,
+On the contrary within computer science we have multiple approaches
+that look very different, but are fundamentally turing machines, or fundamentally
 discrete mathematics. It is not immediately apparent what categories a model
 falls in when the computational model has not been developed at scale or
 competing models are in development. Our goal here, is to discuss the different
@@ -137,37 +136,14 @@ one of those right that we do not know right, but we’re going to instead back 
 The Art of Programming, first start with a very simple use case and get the software to work once.
 
 Continued:
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+# Information Science
 # Data Science
 # Network Science
 # Computer Science
 At this point you are studying algorithms Khambrel. You could have just used string slicing.
 # References
-[1] Claude Shannon a Mathematical Theory of Communication
+[1] Susanne Epps Discrete Mathematics with Applications
+[2] Claude Shannon a Mathematical Theory of Communication
 ```bibtex
 @article{shannon1948,
   title={A Mathematical Theory of Communication},
@@ -178,3 +154,7 @@ At this point you are studying algorithms Khambrel. You could have just used str
   year={1948},
 }
 ```
+[3] Alan Turing On Computable Numbers with Application tot he Entscheidungsproblem
+[4] John Von Neumann
+[5] Alonzo Church
+[6] Kurt Goedel
