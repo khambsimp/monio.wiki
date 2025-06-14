@@ -12,7 +12,16 @@
 ## C
 ## C++
 # Integrated Development Environment
+An IDE is like a Game Engine for a Gamer, it is like a Digital Audio Workstation for a Producer or DJ, it is like a a creative toolset for a person who loves to build software. It is interestign to imagive and discuss, what exactly can it even do?
+
 ## XCode
+
+One interesting aspect about Static Code Analysis is hwo it essentially uses the compiler or interpreter feature of programming lanaguages to generate a parser that actually aids a person through utilizing the language with correct grammaer and syntax as they learnt he language itself, ensurign all code essentially is readable, or is interpretable at a Systematic level before complexity in the project has grown.
+
+Static Code Analysis includes features such as a code formatter, the so called prettier, it also has linting or code highlighting capabilites, as well as a method to utilize code libraries to inform the programmer of possible objects to utilize.
+
+These implementations of static code analysis are usually bundled in a language server and communicatded over protocol to the Text Editor or IDE. Funnily these functions are often parts of the Compiler that are reconfigured to parse data of code that has not run as of yet.
+
 # Board Support Package
 ## UBoot
 ## AC Power Interface
@@ -25,6 +34,7 @@
 ## Hardware Description Language
 ### Verilog
 ### System Verilog
+### Verilator
 ## Graphic Design System 4
 # Text Editor
 ## Hackable Text Editor
