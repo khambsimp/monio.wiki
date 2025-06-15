@@ -36,8 +36,8 @@ or on another Computer Screen. Bits become, and are interpreted as
 crucial elements within natural language. Finally, a person or
 automaton computes this data converting it to another form.
 
-Information resembles a list of techniques. Computer science,
-On the contrary within computer science we have multiple approaches
+Information Science resembles a list of discrete Linguistic techniques. Computer science,
+on the contrary within computer science we have multiple approaches
 that look very different, but are fundamentally turing machines, or fundamentally
 discrete mathematics. It is not immediately apparent what categories a model
 falls in when the computational model has not been developed at scale or

@@ -28,13 +28,19 @@ These implementations of static code analysis are usually bundled in a language 
 ## Unified Eextensible Firmware Interface
 # Microcontroller Development Kit
 ## sdas
+Small Device Assembler
 ## sdcc
+Small Device C Compiler
 ## sdcpp
+Small Device C++ Compiler
 # Process Development Kit
+Verilator
+Process Development Kits begin with a Verilog or Hardware Description Language Compiler then move code to.
 ## Hardware Description Language
+Examples include Verilog and System Verilog
 ### Verilog
 ### System Verilog
 ### Verilator
-## Graphic Design System 4
+### Graphic Design System 4
 # Text Editor
 ## Hackable Text Editor
