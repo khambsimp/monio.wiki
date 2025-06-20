@@ -1,7 +1,24 @@
 # Welcome to the Monio Wiki!
+*This wiki is not about Computing, it is about how to orient your mind in such a way
+that Computation is possible.*
 # Computing
-This wiki is not about Computing, it is about how to orient your mind in such a way
-that Computation is possible.
+A major component of computing is Language itself. In essence, people derive
+natural, logical, mathematical, and programming language through the use of
+symbolic logic theory, which in trun ha a number of techniques to be implemented
+effectively. There are two aspects of an effective and correct language.
+The first are the finite rules for representation of a a particular symbol, or
+expression within that language, the other is the context, or syntax for that
+particular rule which identifies its definition amongst a number of or variety of
+unique expressions within the language.
+
+When we compute the meaning fo an expression within a language we refer to applying
+a set of external rules, grammar, or syntax to a particular expression to simplify,
+i.e. decrease the number of symbols within the expression, or increase the number of symbols in
+the expression. Note is both contexts what is likely more readable, or interpretable
+by the human reader can vary. It could be that symbolic symbolic expressions which are closer
+to form or intent, as a similar expression in written language or prose is most
+appropriate in the long term.
+
 # Game Design
 Sometimes programming presents itself to you, as a video game. Wouldn't things
 be more fun if principles from game design, instead of discrete mathematics
