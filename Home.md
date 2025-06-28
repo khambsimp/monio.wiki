@@ -53,17 +53,25 @@ or on another Computer Screen. Bits become, and are interpreted as
 crucial elements within natural language. Finally, a person or
 automaton computes this data converting it to another form.
 
-Information Science resembles a list of discrete Linguistic techniques. Computer science,
-on the contrary within computer science we have multiple approaches
-that look very different, but are fundamentally turing machines, or fundamentally
-discrete mathematics. It is not immediately apparent what categories a model
-falls in when the computational model has not been developed at scale or
-competing models are in development. Our goal here, is to discuss the different
-ways that computer models can be developed, and by understanding these different
-models of computing determining an appropriate apporoach. different project we
-can use and how do these are
-form computer science as a whole right so I think that the computer science
-done is really discreet math right so it starts with the screen most of the
+Information Science resembles a list of discrete Linguistic techniques.
+Computer science, on the contrary consists of multiple approaches
+that look very different, but are fundamentally Turing machines. Or fundamentally
+Discrete Mathematics. It is not immediately apparent what algorithms are most
+useful when defining a computational model, however at it grows in  size or complexity
+it becomes apprent that a particular algorithm is most effective at managing that
+complexity.
+
+Our goal here, is to discuss the different ways that computer models can be developed,
+and by understanding these different models of computing define an approach in the
+beginning that is likely to scale effectively.
+
+This should be applicable to information Science, as a field in general.
+So a Programming Language is actually a well defined symbolic language with
+a well defined grammar. Programming languages which is are useful, and Turing complete
+tend to have grammar which takes advantage of discrete mathematics, computability theory,
+and algorithms to develop ever more refined
+
+I think that the computer science done is really discreet math right so it starts with the screen most of the
 concepts in computer could be reduced to discrete mathematics one way or
 another The other thing can be reduced to his natural language right so
 these are construct that we define or discrete systems that we define
@@ -126,6 +134,7 @@ is designed to manage data that’s designed to process discreet systems are ins
 tend to have reusable forms themselves because these automata and I’ve been studied
 extensively and still have more studies done.
 # Discrete Mathematics
+What is it?
 # Information Science
 Dependency management is one of the biggest problems facing Information Science today. Many solutions exist to ensure that programmers are developing software in a Binary identitcal environment, which actually can be well defined, however, is done thorugh compilation and version control right now.
 ## Information Theory
