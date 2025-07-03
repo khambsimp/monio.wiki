@@ -65,19 +65,37 @@ Our goal here, is to discuss the different ways that computer models can be deve
 and by understanding these different models of computing define an approach in the
 beginning that is likely to scale effectively.
 
-This should be applicable to information Science, as a field in general.
+This should be applicable to Information Science, as a field in general.
 So a Programming Language is actually a well defined symbolic language with
-a well defined grammar. Programming languages which is are useful, and Turing complete
-tend to have grammar which takes advantage of discrete mathematics, computability theory,
-and algorithms to develop ever more refined
+a well defined formal grammar. Programming languages which is are useful, and Turing complete
+tend to have grammar which takes advantage of discrete mathematics, algorithms,
+and computability theory to minimize their complexity.
 
-I think that the computer science done is really discreet math right so it starts with the screen most of the
-concepts in computer could be reduced to discrete mathematics one way or
-another The other thing can be reduced to his natural language right so
-these are construct that we define or discrete systems that we define
-usually using math and we literally can write these into existence. We
-can write computers into existence and human beings can reason about
-computers, exactly right so we can have a lot of understanding of even
+Discrete Mathematics is usually considered a vital component of computer science.
+Many concepts within the realm of algorithm analysis could be reduced to discrete mathematics.
+However, there are aspects of programming, or software development which
+are qualitative, they are best addressed using natural language. Now between the
+aspects of programming best expressed as discrete systems, and those developed
+qualitatively, we have a solid understanding of the interplay within language
+to develop efficient programs, well to start.
+
+Human beings are actually quite good about reasoning about the performance of computers.
+And for those aspects which we find difficult to reason about we develop specialized
+programming paradigms to abstract away the most difficult aspects of the conceptualizations.
+
+For instance, lets take Hardware Desciption Languages, Bytecode, Assembly Lanaguages,
+and Low Level Programming Languages. Each of these utilize Discrete Mathematics and
+Logic to encode algorithmic expressions in a manner which is easy for human beings to read
+in the case of Low Level Programming Languages, but also can be implemented as fast algorithms
+for manipulating low level expressions of data within a Discrete System.
+
+In additon to handling concepts of discrete mathematics and logic, a Programming
+Language must also be capable of expressing the development of data structures,
+more the qualitative aspect of programming, and also be functional as systems
+programming languages which can express many algorithms which are interleven in
+a way which is readable for people.
+
+exactly right so we can have a lot of understanding of even
 large and seemingly interrelated computers, but the models that we used
 to define those computers or the abstract models or the mathematical
 models those Similarly have to be developed correctly and more my
