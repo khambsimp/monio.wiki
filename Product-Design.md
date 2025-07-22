@@ -1,7 +1,10 @@
-# Program Management
-# Project Management
-# Product Management
-# Product Design
+**Management**
+* Program Management
+* Project Management
+* Product Management
+* Product Design
+Before a machine is developed, usually it is bound by a combination of Program, Project, and Product Management Frameworks.
+An element of these is the Product Design itself.
 Information System
 Machine
 System Theory
@@ -16,7 +19,7 @@ Writers
 Mathematicians
 Scientists
 Technologists
-Engineers
+**Engineering Tools**
 * Model Based Design
 * Model Based Systems Engineering
 * Computer Aided Design

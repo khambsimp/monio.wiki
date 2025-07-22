@@ -187,6 +187,16 @@ Continued:
 At this point you are studying algorithms Khambrel. You could have just used string slicing.
 # References
 [1] Susanne Epps Discrete Mathematics with Applications
+```bibtex
+@book{epp2019discrete,
+  title={Discrete Mathematics with Applications},
+  author={Epp, S.S.},
+  isbn={9780357121467},
+  url={https://books.google.com/books?id=ogGozQEACAAJ},
+  year={2019},
+  publisher={Cengage}
+}
+```
 [2] Claude Shannon a Mathematical Theory of Communication
 ```bibtex
 @article{shannon1948,
