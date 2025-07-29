@@ -45,6 +45,29 @@ Software Engineering
 Computer Engineering
 Electrical Engineering
 Mechanical Engineering
+Now, in turns of mechanical engineering, and structural engineering, and themral engineering the enclosure
+design of monio was truly something different.
+The truth is most Computer enclosures were not designed to be manufactured.
+We should not shy away from the intent of Monio. It really is an instrument. It was designed to enable
+mathematicians to truly be creative in their expression.
+It was solid, and could stand by Scientists while they did their work. Conducting
+much of the heavy lifting, like codifying large amounts of information in various formats.
+It was also humanistic, performative, it was also a language machine which enabled an expresion
+a communication of language. Language not to be encapsulated within ivory, but a relatable
+expression people could rely on when discussing and reasoning about many of the most pressing
+ideas of our time.
+Monio was a powerful language expression, for years the symbolic nature of language as implemented
+was a source of mystique, and Monio preserves this. Whether expressed audiotory, illustratively, or
+through video Monio encapsulates the whole of Language as a complete artifact of human expression.
+
+There is something intentional about a metallic design. If we are to believe monio, it was
+designed in part to be taken apart. It was designed to protect the precious
+information within it, yet, it is also modular, and enables a snapping together
+of multiple components as mechanical ports in a way which is thermally efficient,
+but also preserves the integrity of system components within itself.
+
+It should be thermally efficient, capable of whisking away heat on a bad day, but can be
+held.
 **Mathematical Contributions**
 Simple -> Capable
 Scalable
@@ -66,3 +89,6 @@ Data Science
 Python
 Symbols
 Copies
+**Computer instantiations**
+Monio can exist within the form of a Computer, a Mini Computer,
+a Server, Storage or Mobile and still be effective.

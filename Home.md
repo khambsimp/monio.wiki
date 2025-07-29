@@ -20,6 +20,9 @@ to form or intent, as a similar expression in written language or prose is most
 appropriate in the long term.
 
 # Game Design
+Do you actually need a functioning Information System to design another?
+This is a good question.
+
 Sometimes programming presents itself to you, as a video game. Wouldn't things
 be more fun if principles from game design, instead of discrete mathematics
 influenced how people reason about computers? Monoid Internet is really a play
@@ -95,18 +98,31 @@ more the qualitative aspect of programming, and also be functional as systems
 programming languages which can express many algorithms which are interleven in
 a way which is readable for people.
 
-exactly right so we can have a lot of understanding of even
-large and seemingly interrelated computers, but the models that we used
-to define those computers or the abstract models or the mathematical
-models those Similarly have to be developed correctly and more my
-argument really is it’s more about. We’re not using the abstract
-construct property so you know when we combined these and we define
-systems we’re not because we can’t. You know we we believe that we can’t
-reason about them because they can’t be reasoned about an argument.
-There’s some that can be reasoned about. Should you prescribe The
-right model to them right now Another Cruz Another, crucial component
-of computers and computing is that another crucial component of
-computers and computing is that another crucial component of
+We can have an understanding of even large and seemingly interrelated computers,
+but the models that we use to define those computers, or the abstract models
+applied, or the mathematical models should be developed correctly. Moreso my
+argument really concerns a method to develop refined models of this sort.
+
+Our immediate assumption is that abstract Computing models cannot be readily applied
+to Computing systems. Furthermore we may regard them as reasoing tools in a mathematical
+sense. However, when applying the correct quantitative model to an experimental, or
+design model can aid in the conducting of experiment and computational design.
+
+There are a group arguments, between the development of Computers and there various languages
+that looks like a Building, or City Skyscraper of Computational language Theories:
+Logic
+Symbolic Logic Theory
+Discrete Mathematics
+Algorithms
+Theory of Computation
+Computability Theory
+Complexity Theory
+Automata Theory
+Programming Language Theory
+Formal Language Theory
+
+
+another crucial component of
 computers and computing right is the concert algorithm right is a
 lot similar to algebra and similar with the algebra simplifies you
 triggered trigonometry geometry algebra right is a similar way or

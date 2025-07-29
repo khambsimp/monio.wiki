@@ -1,2 +1,2 @@
-A sidebar will likely have the different locations or sections of
-monio development people are working on.
+Monio is single instantiation of an information system which can be realized
+as a Computer.
