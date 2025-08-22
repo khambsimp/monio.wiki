@@ -19,6 +19,8 @@ Incompleteness Theorem
 Axioms
 German
 Proofs
+There was a question in terms of mathematics, did sets and proof have their own interpretation fdepending on the context of mathematics they were desgned for. And the overwheling repsonse was yes it is possible that Mathematics may have its
+own unique flavor depending on the framewoerk of mathematics it is designed for. So what are the overwheling areas an arenas of mathematics. Well, in one sense one dicussion which is fruitful is that of the particular arguments. Discrete Mathematics, Calculus, and Statistics. That is one set of fiels with applications to the Sciences. Howevr there are other other arguments within those. Let us examine the role of, Analysis. Analysis is very broad reaching as a subject maner and impacts multiple aspects of Mathematics and numerical systems, essentially showing interior symmetry and complexity within their construction. There are many objects or systems which can be constructed from these. Real Analysis, Complex Analysis, Functional Analysis, Numerical Analysis, Harmonic Analysis,Fourier Analysis, Spectral Analysis, Algorithm Analysis. Then there are also their "Theories" the "Theories" are not necessarily abstract or the most abstract, for instance there is Number Theory, Information Theory, Kernel Theory, Probability Theory, Complexity Theory, Automata Theory, Theory of Computation. There are ususally MAthematical constructs with very direct application in real world phenomena, which are also wel contained mathematically within themselvees.
 # Alan Turing
 Theory of Computation
 Turing Machine
