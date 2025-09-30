@@ -10,6 +10,8 @@ How is it possible that Sets and Proofs would be seen as referencing to differen
 What is Language and where does Language come from?
 A finite Language, is one where there exists a finite number of expressions. Meaning is constrewn all over. This may be a question you do not have the tools to answer. That does not matter.
 
+
+
 # Philosophy of Language
 There are aspects which all Languages share in common. First I would differentiate between finite and infinite languages.
 This would be similar to the difference btween a language where every expression has a symbolic expression, and one
@@ -19,5 +21,24 @@ What does your love letter to Launguage look like? At the end of the day Languag
 There is this, Language shall remain beautiful in the eye of the beholder, it shall mediate tongue, discuss, withdraw, and replentish. Language can take any form yet remain a fruitful expression. Language is so much about an attenmpt to shape into reputable order Runes of times prior. Some of the most impressive expressions of language are enamored in a context which is devoid of our understanding, may of these symbols may not be the result of beings. We shall peruse language they way that we might peruse a soliloqy of neutron starts falling into one another.
 # Language Design
 What is your purpose in Language? To peruse, to Simplify. Recursion. Computability. I seek to make an expression so pure, so complete, I shall not have to write again.
+
+# The Language Machine
+In Language terms, the concept of Cognition, Conciousness, Compiler, Recursion, and Axiom are all predicated as occuring within
+individual, distinct, contexts, however, they are all similar in terms of of translation. When we conduct language it is often in
+reference to a commonplace "objective" context. Take mathematical recursion for instance. In Mathematics symbolic expressions
+are expected to be expanded or reduced, translated on form an expression based on underlying axioms, which discern, allowable expressions,
+and the relation between dissimilar expressions. On the other hand, within a Compiler, a Binary expression for a Program,
+or a context of data is sought based on an intiating instruction or command. The compiler is expected to discern using, statistical,
+or pre programmed algorithm an expression which would affirm the instruction, and fetsch instructions by network, or within memeory,
+which would satisfy the intent of its programmer. When we assess Cognition in an objective sense we would expect a verbal, or written
+expression which expresses the state of the mind, albeit the cognition of a single person, at a single moment in time. Altogether, Conciousness
+is an ability to seek an expression which is outside the perspective of the programmer, albeit the prompt. Concoiuss Beings disseminate Language
+as a reflection of their current state, the observer, and that which is discomforting within their memory.
+
+The language machine, much like mathematical presumption is at odds with intuition, because, that which intuition
+ignores, as it is not readily dissociated to readily definiable expressions, is also, the dissiciating kind of expression which expands intuition beyond its immediate sensory experience.
+
+
+
 #
 .
