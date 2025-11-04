@@ -38,6 +38,14 @@ as a reflection of their current state, the observer, and that which is discomfo
 The language machine, much like mathematical presumption is at odds with intuition, because, that which intuition
 ignores, as it is not readily dissociated to readily definiable expressions, is also, the dissiciating kind of expression which expands intuition beyond its immediate sensory experience.
 
+## Conciousness
+Many of us have had the experience, while learning another language, having the experience of dreaming, and experiencing your dream speaking and hearing a formely foreign language. Your Concious mind which feels, is emotive, and reflexively expresses itself in your native tongue, has now chose to utilize your new found language to express itself. Your thoughts and emotions, sense of self remain the same, yet you have another framework by which your concousness is able to express itself.
+
+## Cognition
+In Cognitive Science the expression of the human is that which the impart or interact with in their environment. It may be a hightend sense of
+of elextrical output from a particular region of our brains, or even, a habitiual reaction to color or external stimula, it would seems that
+ppart of our councious expression is not just the choice of word or expression we use to describe our condition, but includes the
+
 
 
 #

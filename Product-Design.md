@@ -13,6 +13,7 @@ Language Instrument
 Prototype
 Modular
 Legos
+Visual Programming languages are like legos anyhow.
 Enclosure
 **Users**
 Writers
