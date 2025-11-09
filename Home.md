@@ -17,8 +17,8 @@ easily can effective expressions be defined within said language.
 
 When we rigourously define the meaning of an expression within a language, we apply
 a set of external rules, grammar, or syntax to a particular expression to simplify,
-i.e. decrease the number of symbols within the expression, or conversely aim to manage
-complexity, i.e increase the number of symbols in
+decrease the number of symbols within the expression, or conversely to manage
+complexity define an abstraction that enables the expression to be parsed.
 
 
 the expression. Note is both contexts what is likely more readable, or interpretable
@@ -187,7 +187,7 @@ What are some simple, straightforward forms of language?
 # Discrete Mathematics
 What is it?
 # Information Science
-Dependency management is one of the biggest problems facing Information Science today. Many solutions exist to ensure that programmers are developing software in a Binary identitcal environment, which actually can be well defined, however, is done thorugh compilation and version control right now.
+Dependency management is one of the biggest problems facing Information Science today. Many solutions exist to ensure that programmers are developing software in a Binary identitcal environment, which actually can be well defined, however, is done thorugh compilation and version control right now. Some notes on Information Science and Information Theory. First there should be a connection between information Science and Information theory;. Information science should apply to the application of interactions or phenomenea within the real world which can benefit from the quentification associated with information theory for which there really are many examples.
 ## Information Theory
 ** Natural Language Interface **
 The foundational development of mathematics as it pertains to mathematics,
@@ -217,10 +217,13 @@ Could Information Theory, actually be Artificial Intelligence in disguise?
 
 We actually do have set theoretical or proof statements about them, and therefore a large portion of this behavior or of them as a discreet description, as a system should actually fall on your mathematics which already exist right and then we can locate a Delta as for the extent to which they do not exist Right now now no what are the major mathematical descriptors of a large language model? What do we know about large language from a mathematical perspective? What we know about large language models is that a they definitely have discrete systems that encode aspects of generative language and computability are we trying to limit them into computability theory not at first right at first what we want to do is show that mathematically they have underpinnings right and then later on we can start to show or argue that these mathematical underpinnings can be existing described in a discreet universe so the next important argument is the fact that our is determining whether the discrete representation of an L system right and it’s probably its properties right occur within the system or outside of it meaning that if the data were changed or corrupted pro realistically would that change the outcome of the actual model itself and real data just to us that it would not right in fact, we know that accuracy for large language models is not paramount rather than accuracy. Frankly, if you derive it with basically a lower bit representation, you still get more or less the same size and fidelity model right now this would suggest that that this would not change the internal representation of data within the large language model or of its final state no bringing in again for volunteering similar , but in a discreet sense is the system computer right so does this system actually lead to a finite representation in a reasonable number of time now to answer this question or focus on systems basically already exist. These have been built right and what we know is that yes there are is a capability for large language models to be represented on computers that are 64 bit likely multi cord, but 64 bit at a lower lower bit representation and with the memory, the dynamic memory that we have available available today, and these systems would be once which could represent be represented and lead to a finite solution in a reasonable amount of time for all persons they are computable functions using general purpose processor, general purpose, computers, and journal, purpose programming, languages, meaning that this experiment is accessible right now if you ask what section of the study should this be placed? It’s clear that a lot of this argument actually come from just the essential information theory argument why because it involves discrete systems which are discernible down to bits or the binary set and it also involves the probability of comprehensible language therefore, this is an experiment that can be done with the Jupiter notebook.
 
+Now what are the problems with information theory as currently expressed which could be expressed at this time. Fiorst, straight up I do not understand the paper by Claude Shannon on the subject. Next even if I take the paper in pices it is still difficult for me to understand what the paper says. I want to learntit anyways becuse thos paper impact the development of fields as diverse as. Information Theory, Communication theory, Coding Theory, Cryptography, LAnguage, Theory of Computation, and even Language itself.
+
+How can I possibly break down information theory into sizeable pieces that can eb addressed one by one? First lets start with the three fielsds of mathematics that all impact development of information theory. These are Calculus, Discrete MAthematics, and Statistics. In a big way the physical universe and language itself are assummed by Shannon to consist of mostly probablistic phenomena. Now these pheneomena are approximated using continuous functiosn, and can be described statistically as markov processes.
+
 The Art of Programming, first start with a very simple use case and get the software to work once.
 
 Continued:
-# Information Science
 # Data Science
 # Network Science
 # Computer Science
@@ -248,7 +251,7 @@ At this point you are studying algorithms Khambrel. You could have just used str
   year={1948},
 }
 ```
-[3] Alan Turing On Computable Numbers with Application tot he Entscheidungsproblem
+[3] Alan Turing On Computable Numbers with Application to the Entscheidungsproblem
 [4] John Von Neumann
 [5] Alonzo Church
 [6] Kurt Goedel
