@@ -3,9 +3,11 @@
 that Computation is possible.*
 # Computing
 A major component of computing is Language itself. In essence, people derive
-natural, logical, mathematical, and programming languages through the use of
-symbolic logic theory. The result of these varied domains of language construction
-mean that there are a multitude of techniques availble to implement language design effectively.
+natural
+logical
+mathematical
+and programming languages
+through the use of symbolic logic theory. The result of these varied domains of language construction mean that there are a multitude of techniques availble to implement language design effectively.
 
 There are two aspects of an effective and correct language.
 The first are the rules for manipulation of a set of symbols. The symbols are used
@@ -252,6 +254,27 @@ At this point you are studying algorithms Khambrel. You could have just used str
 }
 ```
 [3] Alan Turing On Computable Numbers with Application to the Entscheidungsproblem
+```bibtex
+@article{turing1936a,
+  title = {On Computable Numbers, with an Application to the Entscheidungsproblem},
+  author = {Turing, A. M.},
+  journal = {Proceedings of the London Mathematical Society},
+  volume = {42},
+  issue = {1},
+  pages = {230--265},
+  year = {1936},
+  doi = {10.1112/plms/s2-42.1.230}
+}
+```
 [4] John Von Neumann
+```bibtex
+@book{von1966theory,
+title={Theory of Self-Reproducing Automata},
+author={Von Neumann, John and Burks, Arthur W.},
+year={1966},
+publisher={University of Illinois Press},
+}
+```
+
 [5] Alonzo Church
 [6] Kurt Goedel
