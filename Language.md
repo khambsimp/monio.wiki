@@ -7,8 +7,15 @@ Should information be fully describable by audio alone it could only be the aver
 How is it possible that Sets and Proofs would be seen as referencing to different languages entirely although their symbology is similar, or can be reduced to amount to effectively the same? That is if a large amount of quantitative analysis could be written or reduced to an artificially finite language, could the arguments be made that these Analysis are effectively the same? Or would that mean that a universal language were possible?
 
 # Language History
-What is Language and where does Language come from?
+What is Language? And where does Language come from?
 A finite Language, is one where there exists a finite number of expressions. Meaning is constrewn all over. This may be a question you do not have the tools to answer. That does not matter.
+
+What is it about Language, big questions you wish you understood but genuinely do not? What is it
+that bothers you about language and how little you know about it?
+I belive that Calligraphers are the progenitors of written Language, musicians, the progenitors of spoken language. Language can be written anyhow, and and its symbology can allude or devise any communicable theory. 
+
+I honestly don't know, and have not engaged with the origin of language itself.
+What is the origin of afrocentric languages? I do not know. I also do not know the origin of written language and how it came about. So the origin of a Symbol is also not clear to me. What can a Symbol manifest? What does it mean?
 
 
 
@@ -16,6 +23,8 @@ A finite Language, is one where there exists a finite number of expressions. Mea
 There are aspects which all Languages share in common. First I would differentiate between finite and infinite languages.
 This would be similar to the difference btween a language where every expression has a symbolic expression, and one
 where even expressions which were not a valid expression within the language could still be interpreted as an expression.
+They have no philosophy.
+
 # Language Theory
 What does your love letter to Launguage look like? At the end of the day Language resemble that anchient desire to amopharize our external environment to that which drives our internal rhythm. Language can be forged from symbol, carved from rock, spun from fabric, and soacked in reed pen. Is there anything unique about that instruction which is language,
 There is this, Language shall remain beautiful in the eye of the beholder, it shall mediate tongue, discuss, withdraw, and replentish. Language can take any form yet remain a fruitful expression. Language is so much about an attenmpt to shape into reputable order Runes of times prior. Some of the most impressive expressions of language are enamored in a context which is devoid of our understanding, may of these symbols may not be the result of beings. We shall peruse language they way that we might peruse a soliloqy of neutron starts falling into one another.

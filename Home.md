@@ -3,19 +3,14 @@
 that Computation is possible.*
 # Computing
 A major component of computing is Language itself. In essence, people derive
-natural
-logical
-mathematical
-and programming languages
-through the use of symbolic logic theory. The result of these varied domains of language construction mean that there are a multitude of techniques availble to implement language design effectively.
+natural, logical, mathematical and programming languages through the use of symbolic logic theory. The result of these varied domains of language construction mean that there are a multitude of techniques available to implement language design effectively.
 
 There are two aspects of an effective and correct language.
-The first are the rules for manipulation of a set of symbols. The symbols are used
-to contruct a set of expressions considered valid within said language.
+The first are the rules for manipulation of a set of symbols. Symbols are used
+to construct a set of expressions considered correct within said language.
 
-Oftentimes expressions exist in a language, which may apply to discrete,
-and programming languages alike. The second aspect of an effective language is how
-easily can effective expressions be defined within said language.
+The second aspect of an effective language is how easily can an effective expression
+be defined within said language.
 
 When we rigourously define the meaning of an expression within a language, we apply
 a set of external rules, grammar, or syntax to a particular expression to simplify,

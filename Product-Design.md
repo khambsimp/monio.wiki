@@ -1,8 +1,9 @@
-1 **Management**
+**Management**
 * Program Management
 * Project Management
 * Product Management
 * Product Design
+
 Before a machine is developed, usually it is bound by a combination of Program, Project, and Product Management Frameworks.
 An element of these is the Product Design itself.
 Information System
@@ -92,4 +93,4 @@ Symbols
 Copies
 **Computer instantiations**
 Monio can exist within the form of a Computer, a Mini Computer,
-a Server, Storage or Mobile and still be effective.
+a Server, Storage or Mobile, Cloud and still be effective.
