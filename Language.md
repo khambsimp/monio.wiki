@@ -63,10 +63,17 @@ Many of us have had the experience, while learning another language, having the 
 
 ## Cognition
 In Cognitive Science the expression of the human is that which the impart or interact with in their environment. It may be a hightend sense of
-of elextrical output from a particular region of our brains, or even, a habitiual reaction to color or external stimula, it would seems that
-ppart of our councious expression is not just the choice of word or expression we use to describe our condition, but includes the
+of elextrical output from a particular region of our brains, or even, a habitiual reaction to color or external stimula, it would seem that
+part of our concious expression is not just the choice of word or expression we use to describe our condition, but includes the way/ways we choose to interact with our world.
 
+# The Language Hypothesis
+Interesting, that C compilers would have so many options apparent within their immediate interface. 
 
+## Human Beings as Hairs aligning a Black hole
+Human Beings are just like the hairs aligning a black hole. For instance many blackholes exist as an object which intersects
+the very best of our understanding of Information Science, and Physics. Black holes are physical remenants of a star which
+initially imploded on itself, and its standing "hairs" are the remnant, or distant thread of the matter which has fallen upon it.
+The James Webb Space Telescope takes long exposure photographs of light in the infared frequency range and relays that information to a processing center on the ground as bits of information, which is processed by data centers on earth, to determine information about the state of matter within the early universe. We use these uodate mathematical physical models of the early universe, which in tern are used to develop ever more sensite sensors to thhe light of thearly universe, and distribute these high quality mathematical models around the world.
 
 #
 .

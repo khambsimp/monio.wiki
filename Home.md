@@ -186,6 +186,7 @@ What is it?
 # Information Science
 Dependency management is one of the biggest problems facing Information Science today. Many solutions exist to ensure that programmers are developing software in a Binary identitcal environment, which actually can be well defined, however, is done thorugh compilation and version control right now. Some notes on Information Science and Information Theory. First there should be a connection between information Science and Information theory;. Information science should apply to the application of interactions or phenomenea within the real world which can benefit from the quentification associated with information theory for which there really are many examples.
 ## Information Theory
+What is information? Is it Language? Is it Mathematics? Is it whatever bits can be stored most efficiently in a digital medium. Are there limits to information compression? Resistance to datacorruption? Should the so-called Electical ENgineering techniques for these be considered Mathmatics in their own right? If so how should that mathematics be recorded? Have it's own information presented? 
 ** Natural Language Interface **
 The foundational development of mathematics as it pertains to mathematics,
 recursion theory, and computing computability theory, is really the concept of
@@ -220,11 +221,20 @@ How can I possibly break down information theory into sizeable pieces that can e
 
 The Art of Programming, first start with a very simple use case and get the software to work once.
 
+Okay so there is this question of what even is information. We could say that information is an off shoot from mathematics, but that is not necessarily an answer.
+
 Continued:
 # Data Science
 # Network Science
 # Computer Science
 At this point you are studying algorithms Khambrel. You could have just used string slicing.
+## The Busy Beaver Problem
+One instance of Monio is the argument that it is a Discrete Minicomputer optimized to demonstate the Calculability of problems similar to the Busy Beaver Problem.
+For instance:
+Tibor Rado
+A Halting Turing Machine
+Since there exist Turing machines of known sizes that could decide various long- standing conjectures (including Goldbach’s conjecture and the Riemann hypothesis),
+
 # References
 [1] Susanne Epps Discrete Mathematics with Applications
 ```bibtex
