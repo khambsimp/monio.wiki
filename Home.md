@@ -6,26 +6,22 @@ A major component of computing is Language itself. In essence, people derive
 natural, logical, mathematical and programming languages through the use of symbolic logic theory. The result of these varied domains of language construction mean that there are a multitude of techniques available to implement language design effectively.
 
 There are two aspects of an effective and correct language.
-The first are the rules for manipulation of a set of symbols. Symbols are used
-to construct a set of expressions considered correct within said language.
-
-The second aspect of an effective language is how easily can an effective expression
+The first are the rules for manipulation of a set of symbols. These symbols are used
+to construct a set of expressions considered correct within said language. The second is how easily can an effective expression
 be defined within said language.
 
 When we rigourously define the meaning of an expression within a language, we apply
-a set of external rules, grammar, or syntax to a particular expression to simplify,
-decrease the number of symbols within the expression, or conversely to manage
-complexity define an abstraction that enables the expression to be parsed.
+a set of external rules, grammar, and syntax to a particular expression to simplify,
+decrease the number of symbols within the expression or conversely to manage
+complexity to define an abstraction that enables the expression to be parsed.
 
-
-the expression. Note is both contexts what is likely more readable, or interpretable
-by the human reader can vary. It could be that symbolic symbolic expressions which are closer
-to form or intent, as a similar expression in written language or prose is most
-appropriate in the long term.
+Note, within both contexts what is likely more readable, or interpretable
+by the human reader can vary. It is possible that symbolic expressions which are closer
+to form or intent may be similar in expression to a written language or prose. In the long term this might be the most recognizable form of expression.
 
 # Game Design
 Do you actually need a functioning Information System to design another?
-This is a good question.
+Let’s. First begin with the expression of an information system. Why should information be located in a system? And why should that information be stored as written prose, given that speech or video recordings are just as capable as elements to be stored within an information system.
 
 Sometimes programming presents itself to you, as a video game. Wouldn't things
 be more fun if principles from game design, instead of discrete mathematics
