@@ -35,7 +35,8 @@ Small Device C Compiler
 Small Device C++ Compiler
 # Process Development Kit
 Verilator
-Process Development Kits begin with a Verilog or Hardware Description Language Compiler then move code to.
+Process Development Kits begin with a Verilog or Hardware Description Language Compiler then move code to. What is a process development Kit? Process development Kit area series of compilers for a Synthesized semiconductor design, which then designed to be interpreted by a Pure Play Foundry. What kind of mathematics dictate the effectiveness of a process development kit? I Process development Kit is developed in accordance with methods, capabilities defined by the continuum hypothesis. It is developed from the integration of continuous and discrete mathematics. Another example of an analogous system is that of information theory. First a design would exist which represents some sort of design that should be interpreted by a semiconductor process. This design would be interpreted by the autonomous and Hyman system that is a pure play foundry, and then packaged and consumed by the Computing industry. 
+
 ## Hardware Description Language
 Examples include Verilog and System Verilog
 ### Verilog
