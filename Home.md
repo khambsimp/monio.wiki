@@ -28,7 +28,7 @@ Why should information be located on a system? for millennia people have looked 
 
 And why should that information be stored as written prose, given that speech or video recordings are just as capable as elements to be stored within an information system?
 
-The aim of monio is not to dictate a method for information storage, rather it is to highlight historical methods of information compaction. 
+The aim of monio is not to dictate a method for information storage, rather it is to highlight historical methods of information compaction. Information is written as prose, because prose is a discussion and argument or a historical retention. Specifically, this prose is a historical rendition. 
 
 Sometimes programming presents itself to you, as a video game. Wouldn't things
 be more fun if principles from game design, instead of discrete mathematics
