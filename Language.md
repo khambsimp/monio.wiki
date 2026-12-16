@@ -1,5 +1,5 @@
 # Language
-Applied Language in a Monio context means an application of lessons practiced, or developed within a a linguistic framework, utilizing lessons from Philosophy of Language, Language Design, Language Theory, Mathematics, Logic, Formal Language Theory, Symbolic Logic Theory, and Typography, Font Design, Glyphs, Symbols, Script Design, Development, and Mathematical Notation.
+Applied Language in a Monio context means an application of lessons practiced, or developed within a a linguistic framework, utilizing lessons from Philosophy of Language, Language Design, Language Theory, Mathematics, Logic, Formal Language Theory, Symbolic Logic Theory, Typography, Font Design, Glyphs, Symbols, Script Design, Software Development, and Mathematical Notation.
 
 What is it about Language which enables it to not be fully describable my sound, symbol, number, or information?
 Should information be fully describable by audio alone it could only be the average of all verbal expression by its speakers, and were it written it would be the average of all written expression.
@@ -12,7 +12,15 @@ A finite Language, is one where there exists a finite number of expressions. Mea
 
 What is it about Language, big questions you wish you understood but genuinely do not? What is it
 that bothers you about language and how little you know about it?
-I belive that Calligraphers are the progenitors of written Language, musicians, the progenitors of spoken language. Language can be written anyhow, and and its symbology can allude or devise any communicable theory. 
+
+Let's say you were to invent a language, how easy or hard would that be?
+Why develop a language? Because it is possible. 
+
+First, due to the Halting Problem a language is constructed from abstraction, this can be considered a form of linguistics. Given our medium we would assume that said language would be a discrete entity, however, it is understood that both the human mind and nature itself consists of discrete and continuous phenomena. these are discussed by way of the Continuum Hypothesis. 
+
+One way to contand Manin's argument is to imagine that 
+
+I believe that Calligraphers are the progenitors of written Language, musicians, the progenitors of spoken language. Language can be written anyhow, and and its symbology can allude or devise any communicable theory. 
 
 I honestly don't know, and have not engaged with the origin of language itself.
 What is the origin of afrocentric languages? I do not know. I also do not know the origin of written language and how it came about. So the origin of a Symbol is also not clear to me. What can a Symbol manifest? What does it mean?
