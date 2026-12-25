@@ -191,8 +191,9 @@ Dependency management is one of the biggest problems facing Information Science 
 
 ## Information Theory
 Information is the discrete instantiation of the tendency to disorder within the physical science considered entropy. Raw information is language because in order to communicate or store information a physical entity or material object must either maintain interior entropy when compared to its environment or induce entropy into its external environment. Is language a form of mathematics? Both language and mathematics are symbolic and auditory records or discrete representations of a body of knowledge. Information and Entropy then can be represented as a physical medium to store information within. As part of this physical reality the energy required to "store" entropy or information must be done efficiently. This is a manifestation of language. There are limits to information compression. These are discussed within the study of coding theory. Does information have an inert resistance to data corruption? Should electrical engineering be considered mathematics within its own right? If so how should that mathematics be recorded? Or have it's own information presented? In my mind, I have seen electrical engineering utilize techniques from Calculus, Discrete Mathematics, and Statistics. A combination of these would be useful in understanding phenomena within the electrical engineering domain. 
+
 ## Natural Language Interface
-The foundational development of mathematics as it pertains to mathematics,
+What has occurred as the result of a natural language interface? and does information theory give insight into and how and why this is possible? The foundational development of mathematics as it pertains to mathematics,
 recursion theory, and computing computability theory, is really the concept of
 incompleteness. Which is that any axiomatic system has statements within itself
 that cannot be proven. Or that there is not a systematic way to prove the
